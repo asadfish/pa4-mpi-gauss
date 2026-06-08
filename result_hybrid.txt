@@ -1,0 +1,24 @@
+----- n=1024 p=2 omp_threads=1 -----
+N=1024, mode=bcast-cyclic, proc=2, omp_threads=1, neon=1, HAS_NEON=1, serial_us=137042.000, mpi_us=81534.863, speedup=1.681, max_error=0.000
+----- n=1024 p=2 omp_threads=2 -----
+N=1024, mode=bcast-cyclic, proc=2, omp_threads=2, neon=1, HAS_NEON=1, serial_us=140766.750, mpi_us=45471.191, speedup=3.096, max_error=0.000
+----- n=1024 p=2 omp_threads=4 -----
+N=1024, mode=bcast-cyclic, proc=2, omp_threads=4, neon=1, HAS_NEON=1, serial_us=138576.250, mpi_us=474050.522, speedup=0.292, max_error=0.000
+----- n=1024 p=4 omp_threads=1 -----
+N=1024, mode=bcast-cyclic, proc=4, omp_threads=1, neon=1, HAS_NEON=1, serial_us=144616.500, mpi_us=46344.757, speedup=3.120, max_error=0.000
+----- n=1024 p=4 omp_threads=2 -----
+N=1024, mode=bcast-cyclic, proc=4, omp_threads=2, neon=1, HAS_NEON=1, serial_us=142190.250, mpi_us=464074.850, speedup=0.306, max_error=0.000
+----- n=1024 p=4 omp_threads=4 -----
+N=1024, mode=bcast-cyclic, proc=4, omp_threads=4, neon=1, HAS_NEON=1, serial_us=143639.250, mpi_us=1513783.693, speedup=0.095, max_error=0.000
+----- n=1500 p=2 omp_threads=1 -----
+N=1500, mode=bcast-cyclic, proc=2, omp_threads=1, neon=1, HAS_NEON=1, serial_us=501164.250, mpi_us=280758.619, speedup=1.785, max_error=0.000
+----- n=1500 p=2 omp_threads=2 -----
+N=1500, mode=bcast-cyclic, proc=2, omp_threads=2, neon=1, HAS_NEON=1, serial_us=488950.250, mpi_us=133047.342, speedup=3.675, max_error=0.000
+----- n=1500 p=2 omp_threads=4 -----
+N=1500, mode=bcast-cyclic, proc=2, omp_threads=4, neon=1, HAS_NEON=1, serial_us=519617.500, mpi_us=811663.151, speedup=0.640, max_error=0.000
+----- n=1500 p=4 omp_threads=1 -----
+N=1500, mode=bcast-cyclic, proc=4, omp_threads=1, neon=1, HAS_NEON=1, serial_us=450405.750, mpi_us=136420.250, speedup=3.302, max_error=0.000
+----- n=1500 p=4 omp_threads=2 -----
+N=1500, mode=bcast-cyclic, proc=4, omp_threads=2, neon=1, HAS_NEON=1, serial_us=448064.250, mpi_us=837799.549, speedup=0.535, max_error=0.000
+----- n=1500 p=4 omp_threads=4 -----
+N=1500, mode=bcast-cyclic, proc=4, omp_threads=4, neon=1, HAS_NEON=1, serial_us=440574.500, mpi_us=2078175.545, speedup=0.212, max_error=0.000

@@ -1,0 +1,1 @@
+N=256, mode=bcast-cyclic, proc=2, omp_threads=1, neon=1, HAS_NEON=1, serial_us=2309.000, mpi_us=1679.420, speedup=1.375, max_error=0.000
